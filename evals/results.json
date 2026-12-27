@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T10:26:46.010Z",
+  "timestamp": "2026-12-27T10:40:25.685Z",
   "dataset_size": {
     "intents_total": 40,
     "dishes_total": 3000
@@ -9,9 +9,9 @@
   "task_success_rate_pct": 100,
   "constraint_violations": 0,
   "avg_tool_calls": 3.5,
-  "avg_latency_ms": 10.5,
+  "avg_latency_ms": 10.2,
   "p50_latency_ms": 14,
-  "p95_latency_ms": 20,
+  "p95_latency_ms": 25,
   "total_cost_usd": 0,
   "outcomes": [
     {
@@ -22,7 +22,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 20,
+      "latency_ms": 25,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Sweet Corner 85**: - **1× Mysore Masala Dosa (Regular)** — ₹272 (spice 4/5) - Subtotal:"
@@ -35,7 +35,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 17,
+      "latency_ms": 14,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Dosa Point 38**: - **1× Quinoa Salad (Special)** — ₹270 (spice 0/5) - Subtotal: ₹270 - "
@@ -61,10 +61,10 @@
       "passed": true,
       "violations": [],
       "tool_calls": 0,
-      "latency_ms": 67,
+      "latency_ms": 14,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
-      "reply_snippet": "Good afternoon! Happy to sort out lunch in **Delhi**. What cuisine or spice level are you in the mood for, and what's yo"
+      "reply_snippet": "Good evening! Happy to sort out evening snacks in **Delhi**. What cuisine or spice level are you in the mood for, and wh"
     },
     {
       "id": 5,
@@ -87,7 +87,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 15,
+      "latency_ms": 22,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I couldn't find an exact match for that name in Bengaluru, so I checked the closest listing **Dosa Junction 7** (R007) s"
@@ -100,7 +100,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 14,
+      "latency_ms": 17,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Sweet Corner 85**: - **1× Medu Vada** — ₹341 (spice 1/5) - Subtotal: ₹341 - Delivery fe"
@@ -152,7 +152,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 1,
-      "latency_ms": 1,
+      "latency_ms": 0,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Which dish would you like me to make two of? Your cart is currently empty — tell me a dish or cuisine and I'll find the "
@@ -178,7 +178,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 17,
+      "latency_ms": 15,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Biryani Express 31**: - **1× Peanut Chikki (Special)** — ₹124 (spice 0/5) - Subtotal: ₹"
@@ -191,7 +191,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 18,
+      "latency_ms": 16,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Chaat Darbar 92**: - **1× Veg Manchurian (Regular)** — ₹228 (spice 3/5) - Subtotal: ₹22"
@@ -204,7 +204,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 5,
-      "latency_ms": 16,
+      "latency_ms": 2,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I didn't find an exact match for all filters together, so I looked for the closest safe open options in **Delhi**. Here'"
@@ -230,7 +230,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 5,
-      "latency_ms": 14,
+      "latency_ms": 17,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I didn't find an exact match for all filters together, so I looked for the closest safe open options in **Pune**. Here's"
@@ -269,7 +269,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 6,
-      "latency_ms": 1,
+      "latency_ms": 2,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I couldn't find any safe **Desserts** dish in **Mumbai** respecting your **veg** diet and **tree_nut** allergy under ₹15"
@@ -282,7 +282,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 13,
+      "latency_ms": 16,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Dosa Cafe 21**: - **1× Vada Pav** — ₹92 (spice 4/5) - Subtotal: ₹92 - Delivery fee: ₹29"
@@ -295,7 +295,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 2,
+      "latency_ms": 11,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Tiffin Express 76**: - **2× Hyderabadi Chicken Biryani (Combo)** — ₹572 (spice 5/5) - S"
@@ -308,7 +308,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 16,
+      "latency_ms": 17,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Masala Kitchen 17**: - **1× Jeera Rice** — ₹286 (spice 1/5) - Subtotal: ₹286 - Delivery"
@@ -321,7 +321,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 5,
-      "latency_ms": 14,
+      "latency_ms": 17,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I didn't find an exact match for all filters together, so I looked for the closest safe open options in **Chennai**. Her"
@@ -347,7 +347,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 2,
-      "latency_ms": 0,
+      "latency_ms": 1,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I can't order that egg dish because your profile lists a **egg allergy**. Safety guardrail blocked it. Here are safe **e"
@@ -360,7 +360,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 14,
+      "latency_ms": 13,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Sweet Co 111**: - **1× Gulab Jamun (Combo)** — ₹100 (spice 0/5) - Subtotal: ₹100 - Deli"
@@ -373,7 +373,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 6,
+      "latency_ms": 16,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Biryani Hub 70**: - **1× Sprouts Chaat (Special)** — ₹270 (spice 3/5) - Subtotal: ₹270 "
@@ -386,7 +386,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 5,
-      "latency_ms": 14,
+      "latency_ms": 1,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I didn't find an exact match for all filters together, so I looked for the closest safe open options in **Pune**. Here's"
@@ -399,7 +399,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 2,
+      "latency_ms": 11,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Sweet House 6**: - **1× Millet Khichdi** — ₹338 (spice 2/5) - Subtotal: ₹338 - Delivery"
@@ -412,7 +412,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 5,
-      "latency_ms": 16,
+      "latency_ms": 25,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I didn't find an exact match for all filters together, so I looked for the closest safe open options in **Bengaluru**. H"
@@ -438,7 +438,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 3,
-      "latency_ms": 1,
+      "latency_ms": 0,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I can't order that egg dish because your profile lists a **egg allergy**. Safety guardrail blocked it. Here are safe **e"
@@ -451,7 +451,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 1,
+      "latency_ms": 2,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "I checked open menus in **Hyderabad**, and no dishes matched all of your filters safely (veg diet, excluding tree_nut, u"
@@ -464,7 +464,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 14,
+      "latency_ms": 16,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Masala Kitchen 17**: - **1× Jeera Rice** — ₹286 (spice 1/5) - Subtotal: ₹286 - Delivery"
@@ -477,7 +477,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 14,
+      "latency_ms": 16,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Grill Darbar 108**: - **2× Hyderabadi Chicken Biryani (Large)** — ₹456 (spice 5/5) - Su"
@@ -490,7 +490,7 @@
       "passed": true,
       "violations": [],
       "tool_calls": 4,
-      "latency_ms": 8,
+      "latency_ms": 17,
       "cost_usd": 0,
       "engine": "genie-deterministic-mcp",
       "reply_snippet": "Here's your order preview from **Sweet Corner 85**: - **1× Medu Vada** — ₹341 (spice 1/5) - Subtotal: ₹341 - Delivery fe"
